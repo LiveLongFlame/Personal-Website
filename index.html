@@ -92,6 +92,14 @@
             </thead>
             <tbody>
 
+                <!-- Project in dev -->
+                 <tr class="developing-project" onclick="toggleProject('proj7')">
+                    <td>SERAX Forex Algo</td>
+                    <td id="proj7-desc">Loading description...</td>
+                    <td><span class="project-status developing">In Development</span></td>
+                    <td><button onclick="event.stopPropagation(); serax_forex_repo()">View</button></td>
+                </tr> 
+
                 <!-- ChainGuard -->
                 <tr onclick="toggleProject('proj8')">
                     <td>ChainGuard</td>
@@ -100,14 +108,6 @@
                     <td><button onclick="event.stopPropagation(); chain_guard_repo()">View</button></td>
                 </tr>
 
-                <!-- I haven't touched this project in a while will add when i need too -->
-                <!-- Project in dev -->
-                <!-- <tr class="developing-project" onclick="toggleProject('proj7')">
-                    <td>SERAX Forex Algo</td>
-                    <td id="proj7-desc">Loading description...</td>
-                    <td><span class="project-status developing">In Development</span></td>
-                    <td><button onclick="event.stopPropagation(); serax_forex_repo()">View</button></td>
-                </tr> -->
                 <!-- Project 1 -->
                 <tr onclick="toggleProject('proj1')">
                     <td>A* Path Finding</td>
